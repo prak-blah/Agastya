@@ -4,95 +4,63 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jai Jawan Jai Kisan - Honoring Our Heroes</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        .nav { background: #1e3c72; padding: 15px; }
+        .nav a { color: white; text-decoration: none; margin: 0 15px; }
+        .nav a:hover { color: #ffd700; }
+        .hero { background: #667eea; color: white; text-align: center; padding: 50px 20px; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        .features { background: #f8f9fa; padding: 50px 0; }
+        .feature-grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .feature-card { background: white; padding: 20px; border-radius: 10px; width: 300px; text-align: center; }
+        .quote { background: #1e3c72; color: white; text-align: center; padding: 50px 20px; }
+        .footer { background: #333; color: white; padding: 30px 20px; text-align: center; }
+        .btn { display: inline-block; padding: 10px 20px; background: #ffd700; color: #333; text-decoration: none; margin: 10px; border-radius: 5px; }
+        .btn:hover { background: #ffed4e; }
+    </style>
 </head>
 <body>
     <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <i class="fas fa-shield-alt"></i>
-                <span>Jai Jawan Jai Kisan</span>
-            </div>
-            <ul class="nav-menu">
-                <li class="nav-item">
-                    <a href="index.html" class="nav-link active">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="soldiers.html" class="nav-link">Our Soldiers</a>
-                </li>
-                <li class="nav-item">
-                    <a href="farmers.html" class="nav-link">Our Farmers</a>
-                </li>
-                <li class="nav-item">
-                    <a href="history.html" class="nav-link">History</a>
-                </li>
-                <li class="nav-item">
-                    <a href="gallery.html" class="nav-link">Gallery</a>
-                </li>
-                <li class="nav-item">
-                    <a href="contact.html" class="nav-link">Contact</a>
-                </li>
-            </ul>
-            <div class="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
+    <nav class="nav">
+        <div style="text-align: center;">
+            <a href="index.html">Home</a>
+            <a href="soldiers.html">Our Soldiers</a>
+            <a href="farmers.html">Our Farmers</a>
+            <a href="history.html">History</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
         </div>
     </nav>
 
     <!-- Hero Section -->
     <section class="hero">
-        <div class="hero-content">
-            <h1 class="hero-title">Jai Jawan Jai Kisan</h1>
-            <p class="hero-subtitle">Honoring the Pillars of Our Nation</p>
-            <p class="hero-description">
-                A tribute to the brave soldiers who protect our borders and the hardworking farmers who feed our nation. 
-                Two forces that keep India strong and self-reliant.
-            </p>
-            <div class="hero-buttons">
-                <a href="soldiers.html" class="btn btn-primary">Learn About Soldiers</a>
-                <a href="farmers.html" class="btn btn-secondary">Learn About Farmers</a>
-            </div>
-        </div>
-        <div class="hero-image">
-            <div class="hero-symbols">
-                <div class="symbol soldier-symbol">
-                    <i class="fas fa-shield-alt"></i>
-                </div>
-                <div class="symbol farmer-symbol">
-                    <i class="fas fa-seedling"></i>
-                </div>
-            </div>
+        <h1 style="font-size: 3rem; margin-bottom: 20px;">Jai Jawan Jai Kisan</h1>
+        <h2 style="font-size: 1.5rem; margin-bottom: 20px; color: #ffd700;">Honoring the Pillars of Our Nation</h2>
+        <p style="font-size: 1.1rem; margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto;">
+            A tribute to the brave soldiers who protect our borders and the hardworking farmers who feed our nation. 
+            Two forces that keep India strong and self-reliant.
+        </p>
+        <div>
+            <a href="soldiers.html" class="btn">Learn About Soldiers</a>
+            <a href="farmers.html" class="btn">Learn About Farmers</a>
         </div>
     </section>
 
     <!-- Features Section -->
     <section class="features">
         <div class="container">
-            <h2 class="section-title">Why This Matters</h2>
-            <div class="features-grid">
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 40px;">Why This Matters</h2>
+            <div class="feature-grid">
                 <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-flag"></i>
-                    </div>
                     <h3>National Security</h3>
                     <p>Our soldiers ensure the safety and sovereignty of our nation, protecting us from external threats.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-wheat-awn"></i>
-                    </div>
                     <h3>Food Security</h3>
                     <p>Our farmers work tirelessly to provide food for millions, ensuring no Indian goes hungry.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-hands-holding"></i>
-                    </div>
                     <h3>Unity & Strength</h3>
                     <p>Together, soldiers and farmers represent the backbone of India's progress and prosperity.</p>
                 </div>
@@ -101,48 +69,28 @@
     </section>
 
     <!-- Quote Section -->
-    <section class="quote-section">
+    <section class="quote">
         <div class="container">
-            <blockquote class="hero-quote">
+            <blockquote style="font-size: 1.5rem; font-style: italic; margin-bottom: 20px;">
                 "Jai Jawan, Jai Kisan" - A slogan that embodies the spirit of India's self-reliance and national pride.
             </blockquote>
-            <cite>- Lal Bahadur Shastri</cite>
+            <cite style="font-size: 1.2rem; color: #ffd700;">- Lal Bahadur Shastri</cite>
         </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>Jai Jawan Jai Kisan</h3>
-                    <p>A tribute to the heroes who protect and feed our nation.</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="soldiers.html">Our Soldiers</a></li>
-                        <li><a href="farmers.html">Our Farmers</a></li>
-                        <li><a href="history.html">History</a></li>
-                        <li><a href="gallery.html">Gallery</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Connect With Us</h4>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-youtube"></i></a>
-                    </div>
-                </div>
+            <h3>Jai Jawan Jai Kisan</h3>
+            <p>A tribute to the heroes who protect and feed our nation.</p>
+            <div style="margin: 20px 0;">
+                <a href="soldiers.html" style="color: white; margin: 0 10px;">Our Soldiers</a>
+                <a href="farmers.html" style="color: white; margin: 0 10px;">Our Farmers</a>
+                <a href="history.html" style="color: white; margin: 0 10px;">History</a>
+                <a href="gallery.html" style="color: white; margin: 0 10px;">Gallery</a>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 Jai Jawan Jai Kisan. All rights reserved.</p>
-            </div>
+            <p>&copy; 2025 Jai Jawan Jai Kisan. All rights reserved.</p>
         </div>
     </footer>
-
-    <script src="js/main.js"></script>
 </body>
 </html>

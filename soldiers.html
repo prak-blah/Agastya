@@ -4,93 +4,70 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Our Soldiers - Jai Jawan Jai Kisan</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        .nav { background: #1e3c72; padding: 15px; }
+        .nav a { color: white; text-decoration: none; margin: 0 15px; }
+        .nav a:hover { color: #ffd700; }
+        .hero { background: #667eea; color: white; text-align: center; padding: 50px 20px; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        .stats { background: #f8f9fa; padding: 50px 0; }
+        .stats-grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .stat-card { background: white; padding: 20px; border-radius: 10px; width: 250px; text-align: center; }
+        .branches { background: white; padding: 50px 0; }
+        .branches-grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .branch-card { background: #f8f9fa; padding: 20px; border-radius: 10px; width: 350px; }
+        .challenges { background: #f8f9fa; padding: 50px 0; }
+        .challenges-grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .challenge-card { background: white; padding: 20px; border-radius: 10px; width: 250px; text-align: center; }
+        .tribute { background: #1e3c72; color: white; padding: 50px 0; }
+        .footer { background: #333; color: white; padding: 30px 20px; text-align: center; }
+        .stat-number { font-size: 2.5rem; font-weight: bold; color: #1e3c72; }
+        .stat-label { color: #666; margin-top: 10px; }
+    </style>
 </head>
 <body>
     <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <i class="fas fa-shield-alt"></i>
-                <span>Jai Jawan Jai Kisan</span>
-            </div>
-            <ul class="nav-menu">
-                <li class="nav-item">
-                    <a href="index.html" class="nav-link">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="soldiers.html" class="nav-link active">Our Soldiers</a>
-                </li>
-                <li class="nav-item">
-                    <a href="farmers.html" class="nav-link">Our Farmers</a>
-                </li>
-                <li class="nav-item">
-                    <a href="history.html" class="nav-link">History</a>
-                </li>
-                <li class="nav-item">
-                    <a href="gallery.html" class="nav-link">Gallery</a>
-                </li>
-                <li class="nav-item">
-                    <a href="contact.html" class="nav-link">Contact</a>
-                </li>
-            </ul>
-            <div class="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
+    <nav class="nav">
+        <div style="text-align: center;">
+            <a href="index.html">Home</a>
+            <a href="soldiers.html">Our Soldiers</a>
+            <a href="farmers.html">Our Farmers</a>
+            <a href="history.html">History</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <section class="page-hero">
-        <div class="hero-content">
-            <h1 class="hero-title">Our Brave Soldiers</h1>
-            <p class="hero-subtitle">Guardians of Our Nation's Sovereignty</p>
-            <p class="hero-description">
-                From the highest peaks of the Himalayas to the vast deserts of Rajasthan, 
-                our soldiers stand guard, protecting our borders and ensuring our freedom.
-            </p>
-        </div>
-        <div class="hero-image">
-            <div class="soldier-hero-image">
-                <i class="fas fa-medal"></i>
-            </div>
-        </div>
+    <section class="hero">
+        <h1 style="font-size: 3rem; margin-bottom: 20px;">Our Brave Soldiers</h1>
+        <h2 style="font-size: 1.5rem; margin-bottom: 20px; color: #ffd700;">Guardians of Our Nation's Sovereignty</h2>
+        <p style="font-size: 1.1rem; margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto;">
+            From the highest peaks of the Himalayas to the vast deserts of Rajasthan, 
+            our soldiers stand guard, protecting our borders and ensuring our freedom.
+        </p>
     </section>
 
     <!-- Statistics Section -->
-    <section class="stats-section">
+    <section class="stats">
         <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 40px;">Our Armed Forces</h2>
             <div class="stats-grid">
                 <div class="stat-card">
-                    <div class="stat-icon">
-                        <i class="fas fa-users"></i>
-                    </div>
-                    <div class="stat-number" data-target="1400000">0</div>
+                    <div class="stat-number">1,400,000</div>
                     <div class="stat-label">Active Personnel</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-icon">
-                        <i class="fas fa-map-marked-alt"></i>
-                    </div>
-                    <div class="stat-number" data-target="15000">0</div>
+                    <div class="stat-number">15,000</div>
                     <div class="stat-label">Border Posts</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-icon">
-                        <i class="fas fa-heart"></i>
-                    </div>
-                    <div class="stat-number" data-target="26000">0</div>
+                    <div class="stat-number">26,000</div>
                     <div class="stat-label">Sacrifices Made</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-icon">
-                        <i class="fas fa-star"></i>
-                    </div>
-                    <div class="stat-number" data-target="21">0</div>
+                    <div class="stat-number">21</div>
                     <div class="stat-label">Param Vir Chakras</div>
                 </div>
             </div>
@@ -98,44 +75,35 @@
     </section>
 
     <!-- Branches Section -->
-    <section class="branches-section">
+    <section class="branches">
         <div class="container">
-            <h2 class="section-title">Armed Forces Branches</h2>
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 40px;">Armed Forces Branches</h2>
             <div class="branches-grid">
                 <div class="branch-card">
-                    <div class="branch-icon">
-                        <i class="fas fa-plane"></i>
-                    </div>
                     <h3>Indian Air Force</h3>
                     <p>Protecting our skies with advanced aircraft and skilled pilots. The IAF ensures air superiority and provides crucial support during operations.</p>
-                    <ul class="branch-features">
-                        <li><i class="fas fa-check"></i> Air Defense Operations</li>
-                        <li><i class="fas fa-check"></i> Strategic Air Power</li>
-                        <li><i class="fas fa-check"></i> Humanitarian Assistance</li>
+                    <ul>
+                        <li>Air Defense Operations</li>
+                        <li>Strategic Air Power</li>
+                        <li>Humanitarian Assistance</li>
                     </ul>
                 </div>
                 <div class="branch-card">
-                    <div class="branch-icon">
-                        <i class="fas fa-ship"></i>
-                    </div>
                     <h3>Indian Navy</h3>
                     <p>Securing our maritime borders and protecting sea lanes. The Navy plays a crucial role in maintaining India's maritime security.</p>
-                    <ul class="branch-features">
-                        <li><i class="fas fa-check"></i> Maritime Security</li>
-                        <li><i class="fas fa-check"></i> Anti-Piracy Operations</li>
-                        <li><i class="fas fa-check"></i> Naval Diplomacy</li>
+                    <ul>
+                        <li>Maritime Security</li>
+                        <li>Anti-Piracy Operations</li>
+                        <li>Naval Diplomacy</li>
                     </ul>
                 </div>
                 <div class="branch-card">
-                    <div class="branch-icon">
-                        <i class="fas fa-shield-alt"></i>
-                    </div>
                     <h3>Indian Army</h3>
                     <p>The largest branch of the armed forces, protecting our land borders and maintaining internal security across the nation.</p>
-                    <ul class="branch-features">
-                        <li><i class="fas fa-check"></i> Border Protection</li>
-                        <li><i class="fas fa-check"></i> Counter-Insurgency</li>
-                        <li><i class="fas fa-check"></i> Disaster Relief</li>
+                    <ul>
+                        <li>Border Protection</li>
+                        <li>Counter-Insurgency</li>
+                        <li>Disaster Relief</li>
                     </ul>
                 </div>
             </div>
@@ -143,35 +111,23 @@
     </section>
 
     <!-- Challenges Section -->
-    <section class="challenges-section">
+    <section class="challenges">
         <div class="container">
-            <h2 class="section-title">Challenges They Face</h2>
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 40px;">Challenges They Face</h2>
             <div class="challenges-grid">
                 <div class="challenge-card">
-                    <div class="challenge-icon">
-                        <i class="fas fa-mountain"></i>
-                    </div>
                     <h3>Harsh Terrain</h3>
                     <p>From the freezing heights of Siachen to the scorching deserts of Rajasthan, soldiers operate in extreme conditions.</p>
                 </div>
                 <div class="challenge-card">
-                    <div class="challenge-icon">
-                        <i class="fas fa-clock"></i>
-                    </div>
                     <h3>24/7 Vigilance</h3>
                     <p>Our borders never sleep, and neither do our soldiers. They maintain constant vigilance to protect our nation.</p>
                 </div>
                 <div class="challenge-card">
-                    <div class="challenge-icon">
-                        <i class="fas fa-home"></i>
-                    </div>
                     <h3>Family Separation</h3>
                     <p>Long deployments mean extended periods away from families, making personal sacrifices for national duty.</p>
                 </div>
                 <div class="challenge-card">
-                    <div class="challenge-icon">
-                        <i class="fas fa-exclamation-triangle"></i>
-                    </div>
                     <h3>Life-Threatening Risks</h3>
                     <p>Every day brings the risk of injury or worse, yet they continue to serve with unwavering courage.</p>
                 </div>
@@ -180,23 +136,25 @@
     </section>
 
     <!-- Tribute Section -->
-    <section class="tribute-section">
+    <section class="tribute">
         <div class="container">
-            <h2 class="section-title">A Tribute to Our Heroes</h2>
-            <div class="tribute-content">
-                <div class="tribute-text">
-                    <p>Every soldier who has served, is serving, or will serve in the Indian Armed Forces deserves our deepest respect and gratitude. Their sacrifices ensure that we can sleep peacefully at night, knowing our borders are secure.</p>
-                    <p>From the young recruit to the seasoned veteran, each one contributes to the safety and security of our great nation. Their courage, discipline, and dedication inspire generations.</p>
-                    <div class="tribute-quote">
-                        <blockquote>
-                            "The soldier is the Army. No army is better than its soldiers. The soldier is also a citizen. In fact, the highest obligation and privilege of citizenship is that of bearing arms for one's country."
-                        </blockquote>
-                        <cite>- General George S. Patton</cite>
-                    </div>
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 40px;">A Tribute to Our Heroes</h2>
+            <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center;">
+                <div style="flex: 2;">
+                    <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 20px;">
+                        Every soldier who has served, is serving, or will serve in the Indian Armed Forces deserves our deepest respect and gratitude. Their sacrifices ensure that we can sleep peacefully at night, knowing our borders are secure.
+                    </p>
+                    <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 20px;">
+                        From the young recruit to the seasoned veteran, each one contributes to the safety and security of our great nation. Their courage, discipline, and dedication inspire generations.
+                    </p>
+                    <blockquote style="font-style: italic; font-size: 1.2rem; margin: 20px 0; padding: 20px; background: rgba(255,255,255,0.1); border-left: 4px solid #ffd700;">
+                        "The soldier is the Army. No army is better than its soldiers. The soldier is also a citizen. In fact, the highest obligation and privilege of citizenship is that of bearing arms for one's country."
+                        <br><cite style="color: #ffd700;">- General George S. Patton</cite>
+                    </blockquote>
                 </div>
-                <div class="tribute-image">
-                    <div class="memorial-symbol">
-                        <i class="fas fa-flag"></i>
+                <div style="flex: 1; text-align: center;">
+                    <div style="width: 150px; height: 150px; background: #ff6b6b; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 4rem; color: white; margin: 0 auto;">
+                        ★
                     </div>
                 </div>
             </div>
@@ -206,36 +164,16 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>Jai Jawan Jai Kisan</h3>
-                    <p>A tribute to the heroes who protect and feed our nation.</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="soldiers.html">Our Soldiers</a></li>
-                        <li><a href="farmers.html">Our Farmers</a></li>
-                        <li><a href="history.html">History</a></li>
-                        <li><a href="gallery.html">Gallery</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Connect With Us</h4>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-youtube"></i></a>
-                    </div>
-                </div>
+            <h3>Jai Jawan Jai Kisan</h3>
+            <p>A tribute to the heroes who protect and feed our nation.</p>
+            <div style="margin: 20px 0;">
+                <a href="soldiers.html" style="color: white; margin: 0 10px;">Our Soldiers</a>
+                <a href="farmers.html" style="color: white; margin: 0 10px;">Our Farmers</a>
+                <a href="history.html" style="color: white; margin: 0 10px;">History</a>
+                <a href="gallery.html" style="color: white; margin: 0 10px;">Gallery</a>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 Jai Jawan Jai Kisan. All rights reserved.</p>
-            </div>
+            <p>&copy; 2025 Jai Jawan Jai Kisan. All rights reserved.</p>
         </div>
     </footer>
-
-    <script src="js/main.js"></script>
 </body>
 </html> 

@@ -4,68 +4,59 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>History - Jai Jawan Jai Kisan</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        .nav { background: #1e3c72; padding: 15px; }
+        .nav a { color: white; text-decoration: none; margin: 0 15px; }
+        .nav a:hover { color: #ffd700; }
+        .hero { background: #667eea; color: white; text-align: center; padding: 50px 20px; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        .timeline { background: white; padding: 50px 0; }
+        .timeline-item { display: flex; margin-bottom: 30px; align-items: center; }
+        .timeline-date { background: #1e3c72; color: white; padding: 10px 20px; border-radius: 20px; min-width: 100px; text-align: center; margin-right: 20px; }
+        .timeline-content { background: #f8f9fa; padding: 20px; border-radius: 10px; flex: 1; }
+        .context { background: #f8f9fa; padding: 50px 0; }
+        .context-grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .context-card { background: white; padding: 20px; border-radius: 10px; width: 350px; text-align: center; }
+        .significance { background: white; padding: 50px 0; }
+        .significance-content { display: flex; flex-wrap: wrap; gap: 40px; align-items: center; }
+        .point { display: flex; align-items: flex-start; gap: 15px; margin-bottom: 20px; }
+        .point-icon { width: 50px; height: 50px; background: #1e3c72; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; flex-shrink: 0; }
+        .legacy { background: #f8f9fa; padding: 50px 0; }
+        .legacy-grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .legacy-card { background: white; padding: 20px; border-radius: 10px; width: 350px; text-align: center; }
+        .quote { background: #1e3c72; color: white; text-align: center; padding: 50px 20px; }
+        .footer { background: #333; color: white; padding: 30px 20px; text-align: center; }
+    </style>
 </head>
 <body>
     <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <i class="fas fa-shield-alt"></i>
-                <span>Jai Jawan Jai Kisan</span>
-            </div>
-            <ul class="nav-menu">
-                <li class="nav-item">
-                    <a href="index.html" class="nav-link">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="soldiers.html" class="nav-link">Our Soldiers</a>
-                </li>
-                <li class="nav-item">
-                    <a href="farmers.html" class="nav-link">Our Farmers</a>
-                </li>
-                <li class="nav-item">
-                    <a href="history.html" class="nav-link active">History</a>
-                </li>
-                <li class="nav-item">
-                    <a href="gallery.html" class="nav-link">Gallery</a>
-                </li>
-                <li class="nav-item">
-                    <a href="contact.html" class="nav-link">Contact</a>
-                </li>
-            </ul>
-            <div class="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
+    <nav class="nav">
+        <div style="text-align: center;">
+            <a href="index.html">Home</a>
+            <a href="soldiers.html">Our Soldiers</a>
+            <a href="farmers.html">Our Farmers</a>
+            <a href="history.html">History</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <section class="page-hero">
-        <div class="hero-content">
-            <h1 class="hero-title">The History</h1>
-            <p class="hero-subtitle">Origin of "Jai Jawan Jai Kisan"</p>
-            <p class="hero-description">
-                Discover the fascinating story behind one of India's most iconic slogans, 
-                coined during a critical period in our nation's history.
-            </p>
-        </div>
-        <div class="hero-image">
-            <div class="history-hero-image">
-                <i class="fas fa-history"></i>
-            </div>
-        </div>
+    <section class="hero">
+        <h1 style="font-size: 3rem; margin-bottom: 20px;">The History</h1>
+        <h2 style="font-size: 1.5rem; margin-bottom: 20px; color: #ffd700;">Origin of "Jai Jawan Jai Kisan"</h2>
+        <p style="font-size: 1.1rem; margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto;">
+            Discover the fascinating story behind one of India's most iconic slogans, 
+            coined during a critical period in our nation's history.
+        </p>
     </section>
 
     <!-- Timeline Section -->
-    <section class="timeline-section">
+    <section class="timeline">
         <div class="container">
-            <h2 class="section-title">Historical Timeline</h2>
-            <div class="timeline">
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 40px;">Historical Timeline</h2>
+            <div>
                 <div class="timeline-item">
                     <div class="timeline-date">1964</div>
                     <div class="timeline-content">
@@ -106,28 +97,19 @@
     </section>
 
     <!-- Context Section -->
-    <section class="context-section">
+    <section class="context">
         <div class="container">
-            <h2 class="section-title">Historical Context</h2>
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 40px;">Historical Context</h2>
             <div class="context-grid">
                 <div class="context-card">
-                    <div class="context-icon">
-                        <i class="fas fa-flag"></i>
-                    </div>
                     <h3>Post-Independence Challenges</h3>
                     <p>India was still a young nation, barely 18 years old, facing the dual challenges of defending its borders and ensuring food security for its growing population.</p>
                 </div>
                 <div class="context-card">
-                    <div class="context-icon">
-                        <i class="fas fa-balance-scale"></i>
-                    </div>
                     <h3>Balancing Security and Development</h3>
                     <p>The slogan perfectly captured the need to balance national security with agricultural development, recognizing both as essential for India's progress.</p>
                 </div>
                 <div class="context-card">
-                    <div class="context-icon">
-                        <i class="fas fa-unity"></i>
-                    </div>
                     <h3>Unity in Diversity</h3>
                     <p>The phrase brought together two seemingly different sectors, emphasizing that both soldiers and farmers were equally important for the nation's well-being.</p>
                 </div>
@@ -136,41 +118,43 @@
     </section>
 
     <!-- Significance Section -->
-    <section class="significance-section">
+    <section class="significance">
         <div class="container">
-            <h2 class="section-title">Enduring Significance</h2>
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 40px;">Enduring Significance</h2>
             <div class="significance-content">
-                <div class="significance-text">
-                    <h3>Why This Slogan Matters</h3>
-                    <p>The "Jai Jawan Jai Kisan" slogan continues to resonate even today because it addresses two fundamental aspects of any nation's survival and prosperity:</p>
+                <div style="flex: 2;">
+                    <h3 style="font-size: 1.8rem; margin-bottom: 20px;">Why This Slogan Matters</h3>
+                    <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 30px;">
+                        The "Jai Jawan Jai Kisan" slogan continues to resonate even today because it addresses two fundamental aspects of any nation's survival and prosperity:
+                    </p>
                     
-                    <div class="significance-points">
+                    <div>
                         <div class="point">
-                            <i class="fas fa-shield-alt"></i>
+                            <div class="point-icon">🛡️</div>
                             <div>
-                                <h4>National Security</h4>
-                                <p>Without strong armed forces, a nation cannot protect its sovereignty and ensure peace for its citizens.</p>
+                                <h4 style="margin: 0 0 10px 0;">National Security</h4>
+                                <p style="margin: 0;">Without strong armed forces, a nation cannot protect its sovereignty and ensure peace for its citizens.</p>
                             </div>
                         </div>
                         <div class="point">
-                            <i class="fas fa-wheat-awn"></i>
+                            <div class="point-icon">🌾</div>
                             <div>
-                                <h4>Food Security</h4>
-                                <p>Without productive agriculture, a nation cannot feed its population and achieve self-reliance.</p>
+                                <h4 style="margin: 0 0 10px 0;">Food Security</h4>
+                                <p style="margin: 0;">Without productive agriculture, a nation cannot feed its population and achieve self-reliance.</p>
                             </div>
                         </div>
                         <div class="point">
-                            <i class="fas fa-hands-holding"></i>
+                            <div class="point-icon">🤝</div>
                             <div>
-                                <h4>Mutual Dependence</h4>
-                                <p>Soldiers protect the land that farmers cultivate, while farmers feed the soldiers who protect them.</p>
+                                <h4 style="margin: 0 0 10px 0;">Mutual Dependence</h4>
+                                <p style="margin: 0;">Soldiers protect the land that farmers cultivate, while farmers feed the soldiers who protect them.</p>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="significance-image">
-                    <div class="unity-symbol">
-                        <i class="fas fa-infinity"></i>
+                <div style="flex: 1; text-align: center;">
+                    <div style="width: 150px; height: 150px; background: #a55eea; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 4rem; color: white; margin: 0 auto;">
+                        ♾️
                     </div>
                 </div>
             </div>
@@ -178,28 +162,19 @@
     </section>
 
     <!-- Legacy Section -->
-    <section class="legacy-section">
+    <section class="legacy">
         <div class="container">
-            <h2 class="section-title">Lal Bahadur Shastri's Legacy</h2>
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 40px;">Lal Bahadur Shastri's Legacy</h2>
             <div class="legacy-grid">
                 <div class="legacy-card">
-                    <div class="legacy-icon">
-                        <i class="fas fa-user-tie"></i>
-                    </div>
                     <h3>The Man Behind the Slogan</h3>
                     <p>Lal Bahadur Shastri was known for his simplicity, integrity, and dedication to public service. His leadership during the 1965 war and food crisis earned him immense respect.</p>
                 </div>
                 <div class="legacy-card">
-                    <div class="legacy-icon">
-                        <i class="fas fa-lightbulb"></i>
-                    </div>
                     <h3>Vision for India</h3>
                     <p>Shastri's vision emphasized self-reliance, unity, and the importance of both security and development for India's progress.</p>
                 </div>
                 <div class="legacy-card">
-                    <div class="legacy-icon">
-                        <i class="fas fa-heart"></i>
-                    </div>
                     <h3>Enduring Impact</h3>
                     <p>Even after more than 50 years, his slogan continues to inspire and remind us of the fundamental pillars that support our nation.</p>
                 </div>
@@ -208,48 +183,28 @@
     </section>
 
     <!-- Quote Section -->
-    <section class="quote-section">
+    <section class="quote">
         <div class="container">
-            <blockquote class="hero-quote">
+            <blockquote style="font-size: 1.5rem; font-style: italic; margin-bottom: 20px;">
                 "Jai Jawan, Jai Kisan" - A simple yet powerful message that continues to guide India's path towards security and self-reliance.
             </blockquote>
-            <cite>- Lal Bahadur Shastri (1904-1966)</cite>
+            <cite style="font-size: 1.2rem; color: #ffd700;">- Lal Bahadur Shastri (1904-1966)</cite>
         </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>Jai Jawan Jai Kisan</h3>
-                    <p>A tribute to the heroes who protect and feed our nation.</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="soldiers.html">Our Soldiers</a></li>
-                        <li><a href="farmers.html">Our Farmers</a></li>
-                        <li><a href="history.html">History</a></li>
-                        <li><a href="gallery.html">Gallery</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Connect With Us</h4>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-youtube"></i></a>
-                    </div>
-                </div>
+            <h3>Jai Jawan Jai Kisan</h3>
+            <p>A tribute to the heroes who protect and feed our nation.</p>
+            <div style="margin: 20px 0;">
+                <a href="soldiers.html" style="color: white; margin: 0 10px;">Our Soldiers</a>
+                <a href="farmers.html" style="color: white; margin: 0 10px;">Our Farmers</a>
+                <a href="history.html" style="color: white; margin: 0 10px;">History</a>
+                <a href="gallery.html" style="color: white; margin: 0 10px;">Gallery</a>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 Jai Jawan Jai Kisan. All rights reserved.</p>
-            </div>
+            <p>&copy; 2025 Jai Jawan Jai Kisan. All rights reserved.</p>
         </div>
     </footer>
-
-    <script src="js/main.js"></script>
 </body>
 </html> 

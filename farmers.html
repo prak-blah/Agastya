@@ -4,93 +4,75 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Our Farmers - Jai Jawan Jai Kisan</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        .nav { background: #1e3c72; padding: 15px; }
+        .nav a { color: white; text-decoration: none; margin: 0 15px; }
+        .nav a:hover { color: #ffd700; }
+        .hero { background: #667eea; color: white; text-align: center; padding: 50px 20px; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        .stats { background: #f8f9fa; padding: 50px 0; }
+        .stats-grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .stat-card { background: white; padding: 20px; border-radius: 10px; width: 250px; text-align: center; }
+        .crops { background: white; padding: 50px 0; }
+        .crops-grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .crop-card { background: #f8f9fa; padding: 20px; border-radius: 10px; width: 280px; text-align: center; }
+        .challenges { background: #f8f9fa; padding: 50px 0; }
+        .challenges-grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .challenge-card { background: white; padding: 20px; border-radius: 10px; width: 250px; text-align: center; }
+        .solutions { background: white; padding: 50px 0; }
+        .solutions-grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .solution-card { background: #f8f9fa; padding: 20px; border-radius: 10px; width: 250px; text-align: center; }
+        .tribute { background: #1e3c72; color: white; padding: 50px 0; }
+        .footer { background: #333; color: white; padding: 30px 20px; text-align: center; }
+        .stat-number { font-size: 2.5rem; font-weight: bold; color: #1e3c72; }
+        .stat-label { color: #666; margin-top: 10px; }
+        .crop-stats { display: flex; justify-content: space-around; flex-wrap: wrap; gap: 10px; margin-top: 15px; }
+        .crop-stats span { background: white; padding: 5px 10px; border-radius: 15px; font-size: 0.9rem; }
+    </style>
 </head>
 <body>
     <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <i class="fas fa-shield-alt"></i>
-                <span>Jai Jawan Jai Kisan</span>
-            </div>
-            <ul class="nav-menu">
-                <li class="nav-item">
-                    <a href="index.html" class="nav-link">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="soldiers.html" class="nav-link">Our Soldiers</a>
-                </li>
-                <li class="nav-item">
-                    <a href="farmers.html" class="nav-link active">Our Farmers</a>
-                </li>
-                <li class="nav-item">
-                    <a href="history.html" class="nav-link">History</a>
-                </li>
-                <li class="nav-item">
-                    <a href="gallery.html" class="nav-link">Gallery</a>
-                </li>
-                <li class="nav-item">
-                    <a href="contact.html" class="nav-link">Contact</a>
-                </li>
-            </ul>
-            <div class="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
+    <nav class="nav">
+        <div style="text-align: center;">
+            <a href="index.html">Home</a>
+            <a href="soldiers.html">Our Soldiers</a>
+            <a href="farmers.html">Our Farmers</a>
+            <a href="history.html">History</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <section class="page-hero">
-        <div class="hero-content">
-            <h1 class="hero-title">Our Hardworking Farmers</h1>
-            <p class="hero-subtitle">The Backbone of India's Food Security</p>
-            <p class="hero-description">
-                From dawn to dusk, our farmers toil in the fields, ensuring that every Indian 
-                has food on their table. Their dedication feeds our nation and drives our economy.
-            </p>
-        </div>
-        <div class="hero-image">
-            <div class="farmer-hero-image">
-                <i class="fas fa-seedling"></i>
-            </div>
-        </div>
+    <section class="hero">
+        <h1 style="font-size: 3rem; margin-bottom: 20px;">Our Hardworking Farmers</h1>
+        <h2 style="font-size: 1.5rem; margin-bottom: 20px; color: #ffd700;">The Backbone of India's Food Security</h2>
+        <p style="font-size: 1.1rem; margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto;">
+            From dawn to dusk, our farmers toil in the fields, ensuring that every Indian 
+            has food on their table. Their dedication feeds our nation and drives our economy.
+        </p>
     </section>
 
     <!-- Statistics Section -->
-    <section class="stats-section">
+    <section class="stats">
         <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 40px;">Farming in India</h2>
             <div class="stats-grid">
                 <div class="stat-card">
-                    <div class="stat-icon">
-                        <i class="fas fa-users"></i>
-                    </div>
-                    <div class="stat-number" data-target="140000000">0</div>
+                    <div class="stat-number">140M</div>
                     <div class="stat-label">Farmers in India</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-icon">
-                        <i class="fas fa-percentage"></i>
-                    </div>
-                    <div class="stat-number" data-target="58">0</div>
+                    <div class="stat-number">58%</div>
                     <div class="stat-label">Population Dependent</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-icon">
-                        <i class="fas fa-wheat-awn"></i>
-                    </div>
-                    <div class="stat-number" data-target="300">0</div>
+                    <div class="stat-number">300M</div>
                     <div class="stat-label">Million Tonnes Rice</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <div class="stat-number" data-target="18">0</div>
+                    <div class="stat-number">18%</div>
                     <div class="stat-label">% of GDP</div>
                 </div>
             </div>
@@ -98,14 +80,11 @@
     </section>
 
     <!-- Crops Section -->
-    <section class="crops-section">
+    <section class="crops">
         <div class="container">
-            <h2 class="section-title">Major Crops of India</h2>
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 40px;">Major Crops of India</h2>
             <div class="crops-grid">
                 <div class="crop-card">
-                    <div class="crop-icon">
-                        <i class="fas fa-wheat-awn"></i>
-                    </div>
                     <h3>Rice</h3>
                     <p>India is the world's second-largest producer of rice, with West Bengal, Uttar Pradesh, and Punjab being the top producing states.</p>
                     <div class="crop-stats">
@@ -114,9 +93,6 @@
                     </div>
                 </div>
                 <div class="crop-card">
-                    <div class="crop-icon">
-                        <i class="fas fa-seedling"></i>
-                    </div>
                     <h3>Wheat</h3>
                     <p>The second most important food grain, wheat is primarily grown in the northern states of Punjab, Haryana, and Uttar Pradesh.</p>
                     <div class="crop-stats">
@@ -125,9 +101,6 @@
                     </div>
                 </div>
                 <div class="crop-card">
-                    <div class="crop-icon">
-                        <i class="fas fa-leaf"></i>
-                    </div>
                     <h3>Sugarcane</h3>
                     <p>India is the world's largest producer of sugarcane, with Maharashtra, Uttar Pradesh, and Karnataka leading production.</p>
                     <div class="crop-stats">
@@ -136,9 +109,6 @@
                     </div>
                 </div>
                 <div class="crop-card">
-                    <div class="crop-icon">
-                        <i class="fas fa-seedling"></i>
-                    </div>
                     <h3>Cotton</h3>
                     <p>Known as 'white gold', cotton is a major cash crop supporting the textile industry and millions of farmers.</p>
                     <div class="crop-stats">
@@ -151,35 +121,23 @@
     </section>
 
     <!-- Challenges Section -->
-    <section class="challenges-section">
+    <section class="challenges">
         <div class="container">
-            <h2 class="section-title">Challenges Faced by Farmers</h2>
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 40px;">Challenges Faced by Farmers</h2>
             <div class="challenges-grid">
                 <div class="challenge-card">
-                    <div class="challenge-icon">
-                        <i class="fas fa-cloud-rain"></i>
-                    </div>
                     <h3>Climate Change</h3>
                     <p>Unpredictable weather patterns, droughts, and floods are making farming increasingly difficult and risky.</p>
                 </div>
                 <div class="challenge-card">
-                    <div class="challenge-icon">
-                        <i class="fas fa-dollar-sign"></i>
-                    </div>
                     <h3>Financial Stress</h3>
                     <p>High input costs, low crop prices, and lack of access to credit create significant financial burdens.</p>
                 </div>
                 <div class="challenge-card">
-                    <div class="challenge-icon">
-                        <i class="fas fa-tools"></i>
-                    </div>
                     <h3>Technology Gap</h3>
                     <p>Limited access to modern farming techniques and equipment hampers productivity and efficiency.</p>
                 </div>
                 <div class="challenge-card">
-                    <div class="challenge-icon">
-                        <i class="fas fa-road"></i>
-                    </div>
                     <h3>Infrastructure Issues</h3>
                     <p>Poor storage facilities, transportation networks, and market access affect farmers' income.</p>
                 </div>
@@ -188,35 +146,23 @@
     </section>
 
     <!-- Solutions Section -->
-    <section class="solutions-section">
+    <section class="solutions">
         <div class="container">
-            <h2 class="section-title">Supporting Our Farmers</h2>
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 40px;">Supporting Our Farmers</h2>
             <div class="solutions-grid">
                 <div class="solution-card">
-                    <div class="solution-icon">
-                        <i class="fas fa-hand-holding-heart"></i>
-                    </div>
                     <h3>Government Support</h3>
                     <p>Various schemes like PM-KISAN, crop insurance, and MSP ensure farmers receive fair compensation and protection.</p>
                 </div>
                 <div class="solution-card">
-                    <div class="solution-icon">
-                        <i class="fas fa-laptop"></i>
-                    </div>
                     <h3>Digital Agriculture</h3>
                     <p>Technology adoption through apps, weather forecasting, and precision farming improves productivity.</p>
                 </div>
                 <div class="solution-card">
-                    <div class="solution-icon">
-                        <i class="fas fa-handshake"></i>
-                    </div>
                     <h3>Farmer Producer Organizations</h3>
                     <p>Collective farming and marketing help farmers get better prices and reduce costs.</p>
                 </div>
                 <div class="solution-card">
-                    <div class="solution-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
                     <h3>Education & Training</h3>
                     <p>Agricultural extension services and training programs help farmers adopt modern practices.</p>
                 </div>
@@ -225,23 +171,25 @@
     </section>
 
     <!-- Tribute Section -->
-    <section class="tribute-section">
+    <section class="tribute">
         <div class="container">
-            <h2 class="section-title">Honoring Our Annadata</h2>
-            <div class="tribute-content">
-                <div class="tribute-text">
-                    <p>Our farmers are truly the 'Annadata' (food providers) of our nation. Their tireless efforts from sowing to harvesting ensure that no Indian goes hungry. Every grain of rice, every piece of bread, and every vegetable on our plates is a result of their hard work.</p>
-                    <p>Despite facing numerous challenges, they continue to feed our growing population with dedication and resilience. Their contribution to India's economy and food security cannot be overstated.</p>
-                    <div class="tribute-quote">
-                        <blockquote>
-                            "Agriculture is the most healthful, most useful and most noble employment of man."
-                        </blockquote>
-                        <cite>- George Washington</cite>
-                    </div>
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 40px;">Honoring Our Annadata</h2>
+            <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center;">
+                <div style="flex: 2;">
+                    <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 20px;">
+                        Our farmers are truly the 'Annadata' (food providers) of our nation. Their tireless efforts from sowing to harvesting ensure that no Indian goes hungry. Every grain of rice, every piece of bread, and every vegetable on our plates is a result of their hard work.
+                    </p>
+                    <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 20px;">
+                        Despite facing numerous challenges, they continue to feed our growing population with dedication and resilience. Their contribution to India's economy and food security cannot be overstated.
+                    </p>
+                    <blockquote style="font-style: italic; font-size: 1.2rem; margin: 20px 0; padding: 20px; background: rgba(255,255,255,0.1); border-left: 4px solid #ffd700;">
+                        "Agriculture is the most healthful, most useful and most noble employment of man."
+                        <br><cite style="color: #ffd700;">- George Washington</cite>
+                    </blockquote>
                 </div>
-                <div class="tribute-image">
-                    <div class="farmer-symbol">
-                        <i class="fas fa-seedling"></i>
+                <div style="flex: 1; text-align: center;">
+                    <div style="width: 150px; height: 150px; background: #26de81; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 4rem; color: white; margin: 0 auto;">
+                        🌾
                     </div>
                 </div>
             </div>
@@ -251,36 +199,16 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>Jai Jawan Jai Kisan</h3>
-                    <p>A tribute to the heroes who protect and feed our nation.</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="soldiers.html">Our Soldiers</a></li>
-                        <li><a href="farmers.html">Our Farmers</a></li>
-                        <li><a href="history.html">History</a></li>
-                        <li><a href="gallery.html">Gallery</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Connect With Us</h4>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-youtube"></i></a>
-                    </div>
-                </div>
+            <h3>Jai Jawan Jai Kisan</h3>
+            <p>A tribute to the heroes who protect and feed our nation.</p>
+            <div style="margin: 20px 0;">
+                <a href="soldiers.html" style="color: white; margin: 0 10px;">Our Soldiers</a>
+                <a href="farmers.html" style="color: white; margin: 0 10px;">Our Farmers</a>
+                <a href="history.html" style="color: white; margin: 0 10px;">History</a>
+                <a href="gallery.html" style="color: white; margin: 0 10px;">Gallery</a>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 Jai Jawan Jai Kisan. All rights reserved.</p>
-            </div>
+            <p>&copy; 2025 Jai Jawan Jai Kisan. All rights reserved.</p>
         </div>
     </footer>
-
-    <script src="js/main.js"></script>
 </body>
 </html> 

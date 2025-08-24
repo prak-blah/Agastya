@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Jai Jawan Jai Kisan</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>Jai Jawan Jai Kisan</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="soldiers.html" class="nav-link">Our Soldiers</a>
+                </li>
+                <li class="nav-item">
+                    <a href="farmers.html" class="nav-link">Our Farmers</a>
+                </li>
+                <li class="nav-item">
+                    <a href="history.html" class="nav-link">History</a>
+                </li>
+                <li class="nav-item">
+                    <a href="gallery.html" class="nav-link active">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Photo Gallery</h1>
+            <p class="hero-subtitle">Capturing the Spirit of Jai Jawan Jai Kisan</p>
+            <p class="hero-description">
+                A visual journey through the lives, work, and contributions of our brave soldiers 
+                and hardworking farmers who make India proud.
+            </p>
+        </div>
+        <div class="hero-image">
+            <div class="gallery-hero-image">
+                <i class="fas fa-images"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Filters -->
+    <section class="gallery-filters">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="soldiers">Soldiers</button>
+                <button class="filter-btn" data-filter="farmers">Farmers</button>
+                <button class="filter-btn" data-filter="history">History</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Soldier Images -->
+                <div class="gallery-item" data-category="soldiers">
+                    <div class="gallery-image">
+                        <div class="image-placeholder soldier-img-1">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Border Patrol</h3>
+                            <p>Indian soldiers on duty at the border, ensuring our nation's security</p>
+                            <button class="view-btn" onclick="openModal('soldier1')">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="soldiers">
+                    <div class="gallery-image">
+                        <div class="image-placeholder soldier-img-2">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Military Parade</h3>
+                            <p>Indian Armed Forces showcasing their strength and discipline</p>
+                            <button class="view-btn" onclick="openModal('soldier2')">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="soldiers">
+                    <div class="gallery-image">
+                        <div class="image-placeholder soldier-img-3">
+                            <i class="fas fa-plane"></i>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Air Force Display</h3>
+                            <p>Indian Air Force aircraft in formation during Republic Day parade</p>
+                            <button class="view-btn" onclick="openModal('soldier3')">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Farmer Images -->
+                <div class="gallery-item" data-category="farmers">
+                    <div class="gallery-image">
+                        <div class="image-placeholder farmer-img-1">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Harvest Time</h3>
+                            <p>Farmers harvesting wheat in the golden fields of Punjab</p>
+                            <button class="view-btn" onclick="openModal('farmer1')">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="farmers">
+                    <div class="gallery-image">
+                        <div class="image-placeholder farmer-img-2">
+                            <i class="fas fa-wheat-awn"></i>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Rice Cultivation</h3>
+                            <p>Farmers working in paddy fields, ensuring food security</p>
+                            <button class="view-btn" onclick="openModal('farmer2')">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="farmers">
+                    <div class="gallery-image">
+                        <div class="image-placeholder farmer-img-3">
+                            <i class="fas fa-tractor"></i>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Modern Farming</h3>
+                            <p>Farmers using modern equipment to increase productivity</p>
+                            <button class="view-btn" onclick="openModal('farmer3')">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- History Images -->
+                <div class="gallery-item" data-category="history">
+                    <div class="gallery-image">
+                        <div class="image-placeholder history-img-1">
+                            <i class="fas fa-history"></i>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Lal Bahadur Shastri</h3>
+                            <p>The Prime Minister who coined the famous slogan "Jai Jawan Jai Kisan"</p>
+                            <button class="view-btn" onclick="openModal('history1')">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="history">
+                    <div class="gallery-image">
+                        <div class="image-placeholder history-img-2">
+                            <i class="fas fa-flag"></i>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>1965 War Memorial</h3>
+                            <p>Memorial dedicated to the brave soldiers of the 1965 Indo-Pakistan War</p>
+                            <button class="view-btn" onclick="openModal('history2')">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="history">
+                    <div class="gallery-image">
+                        <div class="image-placeholder history-img-3">
+                            <i class="fas fa-landmark"></i>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Green Revolution</h3>
+                            <p>The agricultural transformation that made India self-sufficient in food</p>
+                            <button class="view-btn" onclick="openModal('history3')">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mixed Images -->
+                <div class="gallery-item" data-category="soldiers">
+                    <div class="gallery-image">
+                        <div class="image-placeholder mixed-img-1">
+                            <i class="fas fa-hands-holding"></i>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Unity in Service</h3>
+                            <p>Soldiers and farmers working together for the nation's progress</p>
+                            <button class="view-btn" onclick="openModal('mixed1')">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="farmers">
+                    <div class="gallery-image">
+                        <div class="image-placeholder mixed-img-2">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Organic Farming</h3>
+                            <p>Farmers adopting sustainable and organic farming practices</p>
+                            <button class="view-btn" onclick="openModal('mixed2')">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="soldiers">
+                    <div class="gallery-image">
+                        <div class="image-placeholder mixed-img-3">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Disaster Relief</h3>
+                            <p>Armed forces providing humanitarian assistance during natural disasters</p>
+                            <button class="view-btn" onclick="openModal('mixed3')">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <div class="modal-placeholder">
+                        <i class="fas fa-image"></i>
+                    </div>
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle">Image Title</h2>
+                    <p id="modalDescription">Image description will appear here.</p>
+                    <div class="modal-details">
+                        <div class="detail-item">
+                            <i class="fas fa-calendar"></i>
+                            <span id="modalDate">Date</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span id="modalLocation">Location</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-tag"></i>
+                            <span id="modalCategory">Category</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Jai Jawan Jai Kisan</h3>
+                    <p>A tribute to the heroes who protect and feed our nation.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="soldiers.html">Our Soldiers</a></li>
+                        <li><a href="farmers.html">Our Farmers</a></li>
+                        <li><a href="history.html">History</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Jai Jawan Jai Kisan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html> 
